@@ -136,7 +136,7 @@ mgmt_data_volumes = {
 ################################################################################
 # Compute - EKS
 ################################################################################
-admin_role_arn          = #"arn:aws:iam::ACCOUNT_NUMBER:role/aws-reserved/sso.amazonaws.com/AWSReservedSSO_AdministratorAccess_df1c02ff08a37638"
+admin_role_arn          = #"arn:aws:iam::ACCOUNT_NUMBER:role/aws-reserved/sso.amazonaws.com/AWSReservedSSO_AdministratorAccess_1111222233334444"
 kubernetes_version      = #"1.34"
 eks_deletion_protection = #true
 
