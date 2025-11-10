@@ -120,8 +120,8 @@ resource "aws_iam_role" "karpenter_web" {
         Action = "sts:AssumeRoleWithWebIdentity"
         Condition = {
           StringEquals = {
-            "${local.was_oidc_provider}:sub" = "system:serviceaccount:karpenter:karpenter"
-            "${local.was_oidc_provider}:aud" = "sts.amazonaws.com"
+            "${local.web_oidc_provider}:sub" = "system:serviceaccount:karpenter:karpenter"
+            "${local.web_oidc_provider}:aud" = "sts.amazonaws.com"
           }
         }
         
